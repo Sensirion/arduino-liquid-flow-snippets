@@ -50,7 +50,7 @@ communication with our liquid flow sensors.
 |SF06   | 18 DIY closed loop volume controller | Demonstrates how an SLF3x can be used<br>together with a pump to dispense a controlled volume. |
 |SF06   | 19 DIY flow meter | Stand-alone flow meter using a praphic LCD (SF06 sensors). |
 |SF06   | 20 simple measurement multiple SLF3x | Demonstrates how to use an I2C multiplexer<br>(TCA9548A) to communicate with up to 8<br>SLF3x sensors on the same bus.  |
-|SF06   | 20 Simple Measurement with PWM |  Reads simple measurement data from the<br>SLF3S-1300F and outputs a PWM signal that corresponds to the flow value. |
+|SF06   | 21 Simple Measurement with PWM |  Reads simple measurement data from the<br>SLF3S-1300F and outputs a PWM signal that corresponds to the flow value. |
 
 
 ## Prerequisites
